@@ -78,8 +78,8 @@ Choose **Analyst** or **Supervisor** and enter the password set by author. After
 
 <div>
             
-## Run it
-
+## Run it:
+TRY LIVE:** https://upi-sentinel-qnr4.onrender.com/
 ```bash
 # Backend
 cd backend && pip install -r requirements-dev.txt
