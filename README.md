@@ -51,6 +51,7 @@ Each transaction is scored using only what was known **before** it happened, so 
  
 </div>            
 <div>  
+
 ## Features:
 
 - 🔎 Alert queue with filters and search
@@ -61,6 +62,7 @@ Each transaction is scored using only what was known **before** it happened, so 
 </div>
 
 <div>
+
 ## Sign in:
 
 Choose **Analyst** or **Supervisor** and enter the password set by author. After a wrong attempt, **Forgot password?** shows it on screen.
