@@ -2,7 +2,7 @@
 
 #  UPI Sentinel
 
-**Explainable fraud investigation for UPI transactions**
+**Risk analyzer for UPI transactions**
 
 *The system flags and explains. The analyst decides.*
 
