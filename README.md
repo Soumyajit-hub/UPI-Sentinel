@@ -1,0 +1,71 @@
+<div align="center">
+
+# 🛡️ UPI Sentinel
+
+**Explainable fraud investigation for UPI transactions**
+
+*The system flags and explains. The analyst decides.*
+
+`FastAPI` · `React` · `PostgreSQL` · `scikit-learn` · `Docker`
+
+</div>
+
+---
+
+## What is it?
+
+UPI Sentinel is an investigation workbench, not a fraud predictor. It ranks suspicious transactions by urgency, shows exactly **why** each one was flagged, and keeps a tamper-evident record of every analyst decision.
+
+> ⚠️ Runs on **synthetic data only**. A risk score means "look at this first", never "this is fraud".
+
+## How it works
+
+```
+Transaction → Features → Rules + Anomaly model → Risk score + reasons
+            → Alert (score ≥ 40) → Analyst review → Decision → Audit trail
+```
+
+| Step | What happens |
+|---|---|
+| **1. Detect** | 14 transparent rules plus an Isolation Forest model look for unusual amounts, new payees or devices, odd hours, bursts, mule cash-outs and repeated collect requests |
+| **2. Score** | Each transaction gets 0–100. Alerts start at 40, High priority at 70 |
+| **3. Explain** | Every case lists each triggered indicator, the evidence and its points, so the score is fully traceable |
+| **4. Investigate** | Analysts work cases through *New → Under review → Confirmed / False positive / Escalated*, with a required note |
+| **5. Audit** | Every action is logged with who, what, when, why and rule version, and hash-chained with SHA-256 so edits can be detected |
+
+Each transaction is scored using only what was known **before** it happened, so no future data leaks in.
+
+## Features
+
+- 🔎 Alert queue with filters and search
+- 📋 Case page: evidence table, account profile, linked accounts
+- 👥 Two roles: **Analyst** reviews and escalates, **Supervisor** decides escalated cases
+- 📊 Evaluation of precision, recall and alert load against planted fraud
+- 🔗 One-click audit chain verification
+
+## Sign in
+
+Choose **Analyst** or **Supervisor** and enter the password set in the `DEMO_PASSWORD` variable.
+After a wrong attempt, **Forgot password?** shows it on screen. This is a demo convenience for synthetic data; set `SHOW_PASSWORD_HINT=false` to turn it off.
+
+## Run it
+
+```bash
+# Backend
+cd backend && pip install -r requirements-dev.txt
+uvicorn app.main:app --reload
+
+# Frontend (second terminal)
+cd frontend && npm install && npm run dev
+```
+
+Deploys to **Render** with the included `render.yaml` (web service + Postgres).
+
+## Project layout
+
+```
+backend/    FastAPI app: engine, rules, audit, API
+frontend/   React dashboard
+Dockerfile  One container serves API and dashboard
+render.yaml Render deployment blueprint
+```
