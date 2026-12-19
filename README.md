@@ -74,14 +74,3 @@ uvicorn app.main:app --reload
 # Frontend (second terminal)
 cd frontend && npm install && npm run dev
 ```
-
-Deploys to **Render** with the included `render.yaml` (web service + Postgres).
-
-## Project layout
-
-```
-backend/    FastAPI app: engine, rules, audit, API
-frontend/   React dashboard
-Dockerfile  One container serves API and dashboard
-render.yaml Render deployment blueprint
-```
