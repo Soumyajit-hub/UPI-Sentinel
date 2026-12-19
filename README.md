@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛡️ UPI Sentinel
+#  UPI Sentinel
 
 **Explainable fraud investigation for UPI transactions**
 
@@ -12,13 +12,13 @@
 
 ---
 
-## What is it?
+## Overview
 
 UPI Sentinel is an investigation workbench, not a fraud predictor. It ranks suspicious transactions by urgency, shows exactly **why** each one was flagged, and keeps a tamper-evident record of every analyst decision.
 
 > ⚠️ Runs on **synthetic data only**. A risk score means "look at this first", never "this is fraud".
 
-## How it works
+## Working Principle:
 
 
 Transaction → Features → Rules + Anomaly model → Risk score + reasons
@@ -40,7 +40,7 @@ Each transaction is scored using only what was known **before** it happened, so 
 </div>
 <div>
 
-## How to use it:
+## User Guide:
 
 1. **Sign in** as Analyst or Supervisor. Wrong password? Click *Forgot password?* to see it.
 2. **Alert queue** lists suspicious transactions, highest score first. Click a row to open a case.
@@ -50,20 +50,33 @@ Each transaction is scored using only what was known **before** it happened, so 
 6. **Audit trail** records every decision. Use *Verify* to check the chain is intact.
  
 </div>            
-
-## Features
+<div>  
+## Features:
 
 - 🔎 Alert queue with filters and search
 - 📋 Case page: evidence table, account profile, linked accounts
 - 👥 Two roles: **Analyst** reviews and escalates, **Supervisor** decides escalated cases
 - 📊 Evaluation of precision, recall and alert load against planted fraud
 - 🔗 One-click audit chain verification
+</div>
 
-## Sign in
+<div>
+## Sign in:
 
-Choose **Analyst** or **Supervisor** and enter the password set in the `DEMO_PASSWORD` variable.
-After a wrong attempt, **Forgot password?** shows it on screen. This is a demo convenience for synthetic data; set `SHOW_PASSWORD_HINT=false` to turn it off.
+Choose **Analyst** or **Supervisor** and enter the password set by author. After a wrong attempt, **Forgot password?** shows it on screen.
 
+WORKFLOW:
+
+1. **Sign in** as Analyst or Supervisor. Wrong password? Click *Forgot password?* to see it.
+2. **Alert queue** lists suspicious transactions, highest score first. Click a row to open a case.
+3. **Read the evidence table** to see which indicators triggered the alert and how many points each added.
+4. **Analyst:** Start review, then escalate or close the case with a written note (15+ characters).
+5. **Supervisor:** decides escalated cases as Confirmed suspicious or False positive.
+6. **Audit trail** records every decision. Use *Verify* to check the chain is intact.
+</div>
+
+<div>
+            
 ## Run it
 
 ```bash
@@ -74,3 +87,4 @@ uvicorn app.main:app --reload
 # Frontend (second terminal)
 cd frontend && npm install && npm run dev
 ```
+</div>
