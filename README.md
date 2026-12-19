@@ -24,16 +24,7 @@ UPI Sentinel is an investigation workbench, not a fraud predictor. It ranks susp
 Transaction → Features → Rules + Anomaly model → Risk score + reasons
             → Alert (score ≥ 40) → Analyst review → Decision → Audit trail
 
-<div>
-How to use
-
-1. **Sign in** as Analyst or Supervisor. Wrong password? Click *Forgot password?* to see it.
-2. **Alert queue** lists suspicious transactions, highest score first. Click a row to open a case.
-3. **Read the evidence table** to see which indicators triggered the alert and how many points each added.
-4. **Analyst:** Start review, then escalate or close the case with a written note (15+ characters).
-5. **Supervisor:** decides escalated cases as Confirmed suspicious or False positive.
-6. **Audit trail** records every decision. Use *Verify* to check the chain is intact.
-</div>            
+           
 <div>
 
             
@@ -47,6 +38,19 @@ How to use
 
 Each transaction is scored using only what was known **before** it happened, so no future data leaks in.
 </div>
+<div>
+
+## How to use it:
+
+1. **Sign in** as Analyst or Supervisor. Wrong password? Click *Forgot password?* to see it.
+2. **Alert queue** lists suspicious transactions, highest score first. Click a row to open a case.
+3. **Read the evidence table** to see which indicators triggered the alert and how many points each added.
+4. **Analyst:** Start review, then escalate or close the case with a written note (15+ characters).
+5. **Supervisor:** decides escalated cases as Confirmed suspicious or False positive.
+6. **Audit trail** records every decision. Use *Verify* to check the chain is intact.
+ 
+</div>            
+
 ## Features
 
 - 🔎 Alert queue with filters and search
