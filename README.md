@@ -16,7 +16,7 @@
 
 UPI Sentinel is an investigation workbench, not a fraud predictor. It ranks suspicious transactions by urgency, shows exactly **why** each one was flagged, and keeps a tamper-evident record of every analyst decision.
 
-> ⚠️ Runs on **synthetic data only**. A risk score means "look at this first", never "this is fraud".
+> It Runs on **synthetic data only**. A risk score means "look at this first", never "this is fraud".
 
 ## Working Principle:
 
