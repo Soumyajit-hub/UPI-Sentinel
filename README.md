@@ -54,11 +54,11 @@ Each transaction is scored using only what was known **before** it happened, so 
 
 ## Features:
 
-- 🔎 Alert queue with filters and search
-- 📋 Case page: evidence table, account profile, linked accounts
-- 👥 Two roles: **Analyst** reviews and escalates, **Supervisor** decides escalated cases
-- 📊 Evaluation of precision, recall and alert load against planted fraud
-- 🔗 One-click audit chain verification
+-  Alert queue with filters and search
+-  Case page: evidence table, account profile, linked accounts
+-  Two roles: **Analyst** reviews and escalates, **Supervisor** decides escalated cases
+-  Evaluation of precision, recall and alert load against planted fraud
+-  One-click audit chain verification
 </div>
 
 <div>
