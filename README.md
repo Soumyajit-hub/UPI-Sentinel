@@ -67,8 +67,7 @@ Each transaction is scored using only what was known **before** it happened, so 
 
 Choose **Analyst** or **Supervisor** and enter the password set by author. After a wrong attempt, **Forgot password?** shows it on screen.
 
-- WORKFLOW:
-
+- _**WORKFLOW**_:
 1. **Sign in** as Analyst or Supervisor. Wrong password? Click *Forgot password?* to see it.
 2. **Alert queue** lists suspicious transactions, highest score first. Click a row to open a case.
 3. **Read the evidence table** to see which indicators triggered the alert and how many points each added.
