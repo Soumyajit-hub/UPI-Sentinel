@@ -1,4 +1,5 @@
-# Render Blueprint: one web service (API + dashboard) and one Postgres database.
+# Render Blueprint: one web service (API + dashboard).
+# The database lives outside Render (for example Neon), so it does not expire after 30 days.
 services:
   - type: web
     name: upi-sentinel
@@ -7,16 +8,8 @@ services:
     healthCheckPath: /api/health
     envVars:
       - key: DATABASE_URL
-        fromDatabase:
-          name: sentinel-db
-          property: connectionString
+        sync: false        # paste your Postgres connection string in the Render dashboard
       - key: JWT_SECRET
         generateValue: true
       - key: DEMO_PASSWORD
-        sync: false        # Render asks you for this value when you create the Blueprint
-
-databases:
-  - name: sentinel-db
-    plan: free
-    databaseName: sentinel
-    user: sentinel
+        sync: false
